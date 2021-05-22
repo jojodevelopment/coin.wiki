@@ -32,9 +32,7 @@
 
 适合玩家:   适合新人入门级别
 
-![](https://res.cloudinary.com/duqfept91/image/upload/v1621704931/xx-digital/003_ja9ere.png)
-
-[<img src="http://www.google.com.au/images/nav_logo7.png">](http://google.com.au/)
+[<img src="https://res.cloudinary.com/duqfept91/image/upload/v1621704931/xx-digital/003_ja9ere.png">](https://rebrand.ly/eushoax)
 
 位于香港的交易平台， 因为交易量大所以常年占据排行帮前面。
 
