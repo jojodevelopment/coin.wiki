@@ -57,8 +57,7 @@
 
 适合玩家:   适合初级 和 中级玩家
 
-![](https://res.cloudinary.com/duqfept91/image/upload/v1621704931/xx-digital/004_uno836.png)
-
+[<img src="https://res.cloudinary.com/duqfept91/image/upload/v1621704931/xx-digital/004_uno836.png">](https://rebrand.ly/uja7p52)
 
 也是香港的公司，成立比较早。 是做全球交易的， 目前应该是全球交易量最大的平台。
 交易的币种也是目前最广泛的， 还有他们自己独有币种 BNB.
@@ -92,7 +91,7 @@
 
 适合玩家:   适合中, 高级海外玩家
 
-![](https://res.cloudinary.com/duqfept91/image/upload/v1621704931/xx-digital/005_gdv5dr.png)
+[<img src="https://res.cloudinary.com/duqfept91/image/upload/v1621704931/xx-digital/005_gdv5dr.png">](https://rebrand.ly/gmypi8c)
 
 Bitfinex 也是官方交易量排名靠前的平台。 
 
@@ -118,8 +117,7 @@ Bitfinex 也是官方交易量排名靠前的平台。
 
 适合玩家:   交易费便宜，适合大笔交易做合约的玩家
 
-![](https://res.cloudinary.com/duqfept91/image/upload/v1621704931/xx-digital/006_anafcf.jpg)
-
+[<img src="https://res.cloudinary.com/duqfept91/image/upload/v1621704931/xx-digital/006_anafcf.jpg">](https://rebrand.ly/h9sgbkz)
 
 
 BitMex 主要做杠杆 + 合约的交易。  所以只接受币币的入和出。
@@ -141,7 +139,7 @@ BitMex 主要做杠杆 + 合约的交易。  所以只接受币币的入和出�
 
 适合玩家:   做中段期操作的玩家
 
-![](https://res.cloudinary.com/duqfept91/image/upload/v1621704931/xx-digital/007_ftavxk.png)
+[<img src="https://res.cloudinary.com/duqfept91/image/upload/v1621704931/xx-digital/007_ftavxk.png">](https://rebrand.ly/fa8284)
 
 去年得了国外ADVFN International Financial Awards 奖的一个交易平台，
 这个平台支持的币种不多， 主要是几种主流币。  
