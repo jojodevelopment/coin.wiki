@@ -34,6 +34,8 @@
 
 ![](https://res.cloudinary.com/duqfept91/image/upload/v1621704931/xx-digital/003_ja9ere.png)
 
+[<img src="http://www.google.com.au/images/nav_logo7.png">](http://google.com.au/)
+
 位于香港的交易平台， 因为交易量大所以常年占据排行帮前面。
 
 这个平台主要侧重国内，所以支付和提现方式支持人民币。 支持交易币种也比较多。
