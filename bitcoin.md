@@ -77,7 +77,7 @@
 * **杠杆:** 	125:1
 * **综合评价:**  适合初级玩家， 也适合中级玩家，平台支持的玩法比较多.  国内，国外都支持。
 * **网站:** [www.binance.com](https://rebrand.ly/uja7p52)    (国际版，国内被墙)
-* **网站:** [www.binancezh.cn](https://rebrand.ly/q4ib3t5)    (国内版，国内可使用)
+* **网站:** [www.binancezh.cn](https://rebrand.ly/q4ib3t5)    (国内版，国内可使用, 但是现在也需要翻墙才能注册了)
 
 
 ***
