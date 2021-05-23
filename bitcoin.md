@@ -49,7 +49,7 @@
 * **交易手续费:** 根据交易量来计算， 0.1%
 * **杠杆:** 	20:1
 * **综合评价:**  新人入门级推荐
-* **网站:** [www.okex.com](https://rebrand.ly/eushoax)
+* **网站:** [www.okex.com](https://rebrand.ly/eushoax)   (国内被墙)
 
 
 
@@ -76,7 +76,7 @@
 * **交易手续费:** 更具交易量来计算， 0.1%
 * **杠杆:** 	125:1
 * **综合评价:**  适合初级玩家， 也适合中级玩家，平台支持的玩法比较多.  国内，国外都支持。
-* **网站:** [www.binance.com](https://rebrand.ly/uja7p52)
+* **网站:** [www.binance.com](https://rebrand.ly/uja7p52)    (国内被墙)
 
 
 ***
@@ -109,7 +109,7 @@ Bitfinex 也是官方交易量排名靠前的平台。
 * **交易手续费:** 一般0.1% ，更具交易量来计算， 费用偏高
 * **杠杆:** 	10:1
 * **综合评价:**  适合中，高级海外玩家，需要频繁交易, 平台支持的玩法比较多
-* **网站:** [www.bitfinex.com](https://rebrand.ly/gmypi8c)
+* **网站:** [www.bitfinex.com](https://rebrand.ly/gmypi8c)   (国内被墙)
 
 
 
@@ -132,7 +132,7 @@ BitMex 主要做杠杆 + 合约的交易。  所以只接受币币的入和出�
 * **交易手续费: **0.025% 到 0.0075%
 * **杠杆:** 	100:1
 * **综合评价: ** 适合善于借助杠杆做合约的，需要大量交易的玩家
-* **网站:** [www.bitmex.com](https://rebrand.ly/h9sgbkz)
+* **网站:** [www.bitmex.com](https://rebrand.ly/h9sgbkz)   (国内被墙)
 
 
 ## Primexbt
@@ -155,7 +155,7 @@ BitMex 主要做杠杆 + 合约的交易。  所以只接受币币的入和出�
 * **交易手续费:** 0.01–0.05%,
 * **杠杆:** 	比特币交易100:1，  外汇交易 1000:1
 * **综合评价:**  做中，段期操作的玩家， 不需要身份验证
-* **网站:** [www.primexbt.com](https://rebrand.ly/fa8284)
+* **网站:** [www.primexbt.com](https://rebrand.ly/fa8284)   (国内被墙)
 
 
 ***
