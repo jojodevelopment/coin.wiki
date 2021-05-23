@@ -57,7 +57,7 @@
 
 适合玩家:   适合初级 和 中级玩家
 
-[<img src="https://res.cloudinary.com/duqfept91/image/upload/v1621704931/xx-digital/004_uno836.png">](https://rebrand.ly/uja7p52)
+[<img src="https://res.cloudinary.com/duqfept91/image/upload/v1621704931/xx-digital/004_uno836.png">](https://rebrand.ly/q4ib3t5)
 
 也是香港的公司，成立比较早。 是做全球交易的， 目前应该是全球交易量最大的平台。
 交易的币种也是目前最广泛的， 还有他们自己独有币种 BNB.
@@ -76,7 +76,8 @@
 * **交易手续费:** 更具交易量来计算， 0.1%
 * **杠杆:** 	125:1
 * **综合评价:**  适合初级玩家， 也适合中级玩家，平台支持的玩法比较多.  国内，国外都支持。
-* **网站:** [www.binance.com](https://rebrand.ly/uja7p52)    (国内被墙)
+* **网站:** [www.binance.com](https://rebrand.ly/uja7p52)    (国际版，国内被墙)
+* **网站:** [www.binancezh.cn](https://rebrand.ly/q4ib3t5)    (国内版，国内可使用)
 
 
 ***
