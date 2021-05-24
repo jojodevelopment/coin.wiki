@@ -80,7 +80,7 @@
 * **网站:** [www.binancezh.sh](https://rebrand.ly/dc82dou)    (国内版，国内可使用)
 
 小贴士: 因为币安，网页版经常被屏蔽， 所以可能原先的网址就会失效。
-但是他们家的客户端是一直可以登陆的。  如果有注册问题可以联系 **biquan.service@gmail.com**
+但是他们家的电脑和手机的客户端是一直可以登陆的。  如果有注册问题可以联系 **biquan.service@gmail.com**
 
 
 
